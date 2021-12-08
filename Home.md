@@ -1,1 +1,1 @@
-Welcome to the CopadoIntegrations wiki!
+Welcome to the Copado Integrations Wiki!
